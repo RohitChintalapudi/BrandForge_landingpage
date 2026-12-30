@@ -3,6 +3,10 @@ import { motion, AnimatePresence } from "framer-motion";
 import { ChevronRight, ArrowUpRight, Menu, X } from "lucide-react";
 import { LOGIN_URL, REGISTER_URL } from "../config/appUrls.js";
 
+/**
+ * Floating Dynamic Island navigation bar with scroll-section tracking,
+ * animated active pill indicator, and responsive mobile dropdown.
+ */
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);

@@ -332,6 +332,10 @@ export function WorkflowCard({ card, isActive }) {
   );
 }
 
+/**
+ * Interactive horizontal card-stack carousel showcasing the 4-step BrandForge workflow.
+ * Supports auto-looping, keyboard/button navigation, and responsive card sizing.
+ */
 export function ScrollStackWorkflow({
   cardWidth = 350,
   cardHeight = 490,
