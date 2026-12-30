@@ -55,6 +55,10 @@ const staggerContainer = {
   },
 };
 
+/**
+ * Main BrandForge marketing landing page featuring the hero, interactive
+ * dual-role simulator, campaign explorer, workflow showcase, and ROI calculator.
+ */
 const LandingPage = () => {
   // State for interactive live dashboard preview
   const [dashboardView, setDashboardView] = useState("brand"); // "brand" | "creator"
