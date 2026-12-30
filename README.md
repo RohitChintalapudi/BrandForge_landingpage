@@ -203,3 +203,7 @@ Optimized for [Vercel](https://vercel.com/) or [Netlify](https://www.netlify.com
 3. Deploy.
 
 Production URL: **[brand-forge-frontend.vercel.app](https://brand-forge-frontend.vercel.app)**
+
+## Contributing
+
+Contributions are welcome! Please read the [Contributing Guide](CONTRIBUTING.md) for local setup instructions, lint/build checks, and commit message conventions.
